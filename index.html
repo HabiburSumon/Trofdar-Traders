@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="তরফদার ট্রেডার্স (দুলু ভাই) - বাংলাদেশী কৃষকদের জন্য প্রিমিয়াম কৃষি পণ্য। সার, বীজ, কীটনাশক ও কৃষি সরঞ্জাম। Torofder Traders - Premium agricultural products for Bangladeshi farmers." />
+  <meta name="keywords" content="কৃষি, সার, বীজ, কীটনাশক, কৃষি সরঞ্জাম, বাংলাদেশ, agriculture, fertilizer, seeds, pesticides, farming tools, Bangladesh" />
+  <meta name="author" content="তরফদার ট্রেডার্স" />
+  <meta name="theme-color" content="#4CAF50" />
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="তরফদার ট্রেডার্স (দুলু ভাই) - Agricultural Products" />
+  <meta property="og:description" content="Premium agricultural products for Bangladeshi farmers" />
+  <meta property="og:type" content="website" />
+  
+  <title>তরফদার ট্রেডার্স (দুলু ভাই) | Premium Agricultural Products</title>
+  
+  <!-- Google Fonts - Load efficiently -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>" />
+</head>
+<body class="bg-white text-gray-800 antialiased">
+
+  <!-- ============================================ -->
+  <!-- SECTION 1: STICKY HEADER/NAVBAR -->
+  <!-- ============================================ -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm shadow-sm transition-shadow duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <!-- Logo & Name -->
+        <a href="#home" class="flex items-center gap-2 md:gap-3">
+          <span class="text-2xl md:text-3xl">🌿</span>
+          <div class="leading-tight">
+            <h1 class="text-sm md:text-lg font-bold text-primary-dark">তরফদার ট্রেডার্স</h1>
+            <p class="text-xs text-gray-500 font-medium">(দুলু ভাই)</p>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-6 lg:gap-8">
+          <a href="#home" class="text-gray-700 hover:text-primary font-medium transition-colors" data-i18n="navHome">হোম</a>
+          <a href="#products" class="text-gray-700 hover:text-primary font-medium transition-colors" data-i18n="navProducts">পণ্যসমূহ</a>
+          <a href="#tips" class="text-gray-700 hover:text-primary font-medium transition-colors" data-i18n="navTips">কৃষি পরামর্শ</a>
+          <a href="#about" class="text-gray-700 hover:text-primary font-medium transition-colors" data-i18n="navAbout">আমাদের সম্পর্কে</a>
+          <a href="#contact" class="text-gray-700 hover:text-primary font-medium transition-colors" data-i18n="navContact">যোগাযোগ</a>
+        </nav>
+
+        <!-- Language Toggle & Mobile Menu Button -->
+        <div class="flex items-center gap-3">
+          <button id="lang-toggle" class="text-sm font-semibold text-primary-dark hover:text-primary border border-primary/30 rounded-full px-3 py-1 hover:bg-primary-light transition-colors">
+            English
+          </button>
+          <button id="mobile-menu-btn" class="md:hidden p-2 text-gray-600 hover:text-primary">
+            <svg id="menu-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+            <svg id="close-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="hidden md:hidden pb-4 border-t border-gray-100">
+        <nav class="flex flex-col gap-1 pt-3">
+          <a href="#home" class="px-3 py-2 rounded-lg text-gray-700 hover:bg-primary-light hover:text-primary font-medium transition-colors" data-i18n="navHome">হোম</a>
+          <a href="#products" class="px-3 py-2 rounded-lg text-gray-700 hover:bg-primary-light hover:text-primary font-medium transition-colors" data-i18n="navProducts">পণ্যসমূহ</a>
+          <a href="#tips" class="px-3 py-2 rounded-lg text-gray-700 hover:bg-primary-light hover:text-primary font-medium transition-colors" data-i18n="navTips">কৃষি পরামর্শ</a>
+          <a href="#about" class="px-3 py-2 rounded-lg text-gray-700 hover:bg-primary-light hover:text-primary font-medium transition-colors" data-i18n="navAbout">আমাদের সম্পর্কে</a>
+          <a href="#contact" class="px-3 py-2 rounded-lg text-gray-700 hover:bg-primary-light hover:text-primary font-medium transition-colors" data-i18n="navContact">যোগাযোগ</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================================ -->
+  <!-- SECTION 2: HERO SECTION -->
+  <!-- ============================================ -->
+  <section id="home" class="relative min-h-screen flex items-center pt-16 md:pt-20">
+    <!-- Background Slider -->
+    <div class="absolute inset-0 z-0" id="hero-slider">
+      <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1543257580-7269da773bf5?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')"></div>
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')"></div>
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=1920&q=80')"></div>
+      <div class="absolute inset-0 bg-gradient-to-r from-black/70 via-black/50 to-black/30 z-10"></div>
+      <!-- Slider Dots -->
+      <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-20 flex items-center gap-3">
+        <button class="hero-dot active" data-slide="0"></button>
+        <button class="hero-dot" data-slide="1"></button>
+        <button class="hero-dot" data-slide="2"></button>
+      </div>
+      <!-- Slider Arrows -->
+      <button id="hero-prev" class="absolute left-4 top-1/2 -translate-y-1/2 z-20 w-10 h-10 bg-white/15 hover:bg-white/30 backdrop-blur-sm rounded-full flex items-center justify-center text-white transition-colors" aria-label="Previous slide">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+      </button>
+      <button id="hero-next" class="absolute right-4 top-1/2 -translate-y-1/2 z-20 w-10 h-10 bg-white/15 hover:bg-white/30 backdrop-blur-sm rounded-full flex items-center justify-center text-white transition-colors" aria-label="Next slide">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+      </button>
+    </div>
+
+    <!-- Hero Content -->
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+      <div class="max-w-2xl">
+        <div class="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm rounded-full px-4 py-2 mb-6">
+          <span class="w-2 h-2 bg-green-400 rounded-full animate-pulse"></span>
+          <span class="text-white/90 text-sm font-medium">🌿 তরফদার ট্রেডার্স</span>
+        </div>
+        
+        <h2 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-4" data-i18n="heroTitle">
+          স্মার্ট কৃষি, উন্নত ফসল
+        </h2>
+        
+        <p class="text-base sm:text-lg text-white/85 mb-8 leading-relaxed max-w-lg" data-i18n="heroSubtitle">
+          বাংলাদেশী কৃষকদের জন্য প্রিমিয়াম কৃষি পণ্য। সাশ্রয়ী মূল্যে উন্নতমানের সার, বীজ, কীটনাশক ও কৃষি সরঞ্জাম।
+        </p>
+
+        <div class="flex flex-wrap gap-4">
+          <a href="#products" class="inline-flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-semibold px-6 py-3 rounded-xl transition-colors shadow-lg shadow-primary/30">
+            <span data-i18n="heroBtn1">কৃষি পণ্য কিনুন</span>
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+          <a href="#tips" class="inline-flex items-center gap-2 bg-white/15 hover:bg-white/25 backdrop-blur-sm text-white font-semibold px-6 py-3 rounded-xl transition-colors border border-white/20">
+            <span data-i18n="heroBtn2">কৃষি পরামর্শ নিন</span>
+          </a>
+        </div>
+
+        <!-- Trust badges -->
+        <div class="flex flex-wrap items-center gap-6 mt-10 text-white/80">
+          <div class="flex items-center gap-2">
+            <span class="text-2xl">🌾</span>
+            <span class="text-sm">উন্নত বীজ</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="text-2xl">🧪</span>
+            <span class="text-sm">মানসম্পন্ন সার</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="text-2xl">🛡️</span>
+            <span class="text-sm">কার্যকর কীটনাশক</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- SECTION 3: PRODUCT CATEGORIES -->
+  <!-- ============================================ -->
+  <section id="products" class="py-16 md:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-12 md:mb-16 scroll-reveal">
+        <span class="inline-block bg-primary-light text-primary-dark text-sm font-semibold px-4 py-1.5 rounded-full mb-4">🛒 পণ্য</span>
+        <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4" data-i18n="catTitle">আমাদের পণ্য বিভাগ</h2>
+        <p class="text-gray-600 text-lg" data-i18n="catSubtitle">সফল চাষের জন্য যা যা প্রয়োজন</p>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
+        <!-- Fertilizers -->
+        <div class="group bg-white rounded-2xl border border-gray-100 overflow-hidden hover:shadow-xl hover:shadow-primary/10 transition-all duration-300 scroll-reveal">
+          <div class="relative h-48 overflow-hidden">
+            <img src="https://media.istockphoto.com/id/165174529/photo/fertilizer-in-hand.jpg?s=2048x2048&w=is&k=20&c=4xo3m9YDQEfxLBtAWjwU5xFEwCMjpHImZx4Xgs3f3Yg=" 
+                 alt="Fertilizers" 
+                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                 loading="lazy" />
+            <div class="absolute top-3 left-3 bg-primary text-white text-xs font-bold px-3 py-1 rounded-full">🧪 সার</div>
+          </div>
+          <div class="p-5">
+            <h3 class="text-lg font-bold text-gray-900 mb-2" data-i18n="catFertilizers">সার</h3>
+            <p class="text-gray-600 text-sm mb-4 leading-relaxed" data-i18n="catFertilizersDesc">উন্নত ফসল ফলন এবং মাটির স্বাস্থ্যের জন্য প্রিমিয়াম মানের সার।</p>
+            <a href="https://wa.me/8801724707781?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%B8%E0%A6%BE%E0%A6%B0%20%E0%A6%B8ম্পর্কে%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87" 
+               class="inline-flex items-center gap-1 text-primary font-semibold text-sm hover:text-primary-dark transition-colors">
+              <span data-i18n="catBtn">পণ্য দেখুন</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Pesticides -->
+        <div class="group bg-white rounded-2xl border border-gray-100 overflow-hidden hover:shadow-xl hover:shadow-primary/10 transition-all duration-300 scroll-reveal">
+          <div class="relative h-48 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600&q=75" 
+                 alt="Pesticides" 
+                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                 loading="lazy" />
+            <div class="absolute top-3 left-3 bg-red-500 text-white text-xs font-bold px-3 py-1 rounded-full">🛡️ কীটনাশক</div>
+          </div>
+          <div class="p-5">
+            <h3 class="text-lg font-bold text-gray-900 mb-2" data-i18n="catPesticides">কীটনাশক</h3>
+            <p class="text-gray-600 text-sm mb-4 leading-relaxed" data-i18n="catPesticidesDesc">আপনার মূল্যবান ফসল রক্ষার জন্য কার্যকর কীট নিয়ন্ত্রণ সমাধান।</p>
+            <a href="https://wa.me/8801724707781?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%95%E0%A7%80%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A6%B6%E0%A6%95%20%E0%A6%B8ম্পর্কে%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87" 
+               class="inline-flex items-center gap-1 text-primary font-semibold text-sm hover:text-primary-dark transition-colors">
+              <span data-i18n="catBtn">পণ্য দেখুন</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Seeds -->
+        <div class="group bg-white rounded-2xl border border-gray-100 overflow-hidden hover:shadow-xl hover:shadow-primary/10 transition-all duration-300 scroll-reveal">
+          <div class="relative h-48 overflow-hidden">
+            <img src="https://plus.unsplash.com/premium_photo-1722945635992-8eda6a907978?q=80&w=2260&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" 
+                 alt="Seeds" 
+                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                 loading="lazy" />
+            <div class="absolute top-3 left-3 bg-amber-500 text-white text-xs font-bold px-3 py-1 rounded-full">🌾 বীজ</div>
+          </div>
+          <div class="p-5">
+            <h3 class="text-lg font-bold text-gray-900 mb-2" data-i18n="catSeeds">বীজ</h3>
+            <p class="text-gray-600 text-sm mb-4 leading-relaxed" data-i18n="catSeedsDesc">ধান, শাকসবজি ও মৌসুমী ফসলের জন্য উচ্চমানের প্রত্যয়িত বীজ।</p>
+            <a href="https://wa.me/8801724707781?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%AC%E0%A7%80%E0%A6%9C%20%E0%A6%B8ম্পর্কে%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87" 
+               class="inline-flex items-center gap-1 text-primary font-semibold text-sm hover:text-primary-dark transition-colors">
+              <span data-i18n="catBtn">পণ্য দেখুন</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Farming Tools -->
+        <div class="group bg-white rounded-2xl border border-gray-100 overflow-hidden hover:shadow-xl hover:shadow-primary/10 transition-all duration-300 scroll-reveal">
+          <div class="relative h-48 overflow-hidden">
+            <img src="https://plus.unsplash.com/premium_photo-1663075955515-0b0a7acbb78e?q=80&w=1287&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" 
+                 alt="Farming Tools" 
+                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                 loading="lazy" />
+            <div class="absolute top-3 left-3 bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full">🔧 সরঞ্জাম</div>
+          </div>
+          <div class="p-5">
+            <h3 class="text-lg font-bold text-gray-900 mb-2" data-i18n="catTools">কৃষি সরঞ্জাম</h3>
+            <p class="text-gray-600 text-sm mb-4 leading-relaxed" data-i18n="catToolsDesc">দক্ষ কৃষির জন্য আধুনিক এবং ঐতিহ্যবাহী কৃষি সরঞ্জাম।</p>
+            <a href="https://wa.me/8801724707781?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%95%E0%A7%83%E0%A6%B7%E0%A6%BF%20%E0%A6%B8%E0%A6%B0%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A6%BE%E0%A6%AE%20%E0%A6%B8ম্পর্কে%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87" 
+               class="inline-flex items-center gap-1 text-primary font-semibold text-sm hover:text-primary-dark transition-colors">
+              <span data-i18n="catBtn">পণ্য দেখুন</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- SECTION 4: AGRICULTURE GALLERY -->
+  <!-- ============================================ -->
+  <section id="gallery" class="py-16 md:py-24 relative" style="background-image: url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1920&q=80'); background-size: cover; background-attachment: fixed; background-position: center;">
+    <div class="absolute inset-0 bg-white/90"></div>
+    <div class="relative z-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-12 md:mb-16 scroll-reveal">
+        <span class="inline-block bg-white text-primary-dark text-sm font-semibold px-4 py-1.5 rounded-full mb-4">📸 গ্যালারি</span>
+        <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4" data-i18n="galTitle">কৃষি গ্যালারি</h2>
+        <p class="text-gray-600 text-lg" data-i18n="galSubtitle">বাংলাদেশের কৃষির সুন্দর দৃশ্য</p>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4">
+        <div class="relative group overflow-hidden rounded-xl aspect-square scroll-reveal">
+          <img src="https://images.unsplash.com/photo-1602989106211-81de671c23a9?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Rice field" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" loading="lazy" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+            <span class="text-white text-sm font-medium">🌾 ধান ক্ষেত</span>
+          </div>
+        </div>
+
+        <div class="relative group overflow-hidden rounded-xl aspect-square md:col-span-2 md:row-span-2 scroll-reveal">
+          <img src="https://plus.unsplash.com/premium_photo-1664551734578-fe47fea8cab8?q=80&w=1288&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Fresh vegetables" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" loading="lazy" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+            <span class="text-white text-sm font-medium">🥬 তাজা শাকসবজি</span>
+          </div>
+        </div>
+
+        <div class="relative group overflow-hidden rounded-xl aspect-square scroll-reveal">
+          <img src="https://images.unsplash.com/photo-1592841200221-a6898f307baa?w=500&q=75" alt="Tomato farming" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" loading="lazy" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+            <span class="text-white text-sm font-medium">🍅 টমেটো চাষ</span>
+          </div>
+        </div>
+
+        <div class="relative group overflow-hidden rounded-xl aspect-square scroll-reveal">
+          <img src="https://plus.unsplash.com/premium_photo-1674019235851-8d9f614096b8?q=80&w=1336&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Green farmland" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" loading="lazy" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+            <span class="text-white text-sm font-medium">🌱 সবুজ ক্ষেত</span>
+          </div>
+        </div>
+
+        <div class="relative group overflow-hidden rounded-xl aspect-square scroll-reveal">
+          <img src="https://images.unsplash.com/photo-1546860255-95536c19724e?q=80&w=1308&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Chili farming" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" loading="lazy" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+            <span class="text-white text-sm font-medium">🌶️ মরিচ চাষ</span>
+          </div>
+        </div>
+
+        <div class="relative group overflow-hidden rounded-xl aspect-square scroll-reveal">
+          <img src="https://images.unsplash.com/photo-1505471768190-275e2ad7b3f9?q=80&w=1287&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Farmland" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" loading="lazy" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+            <span class="text-white text-sm font-medium">👨‍🌾 কৃষক</span>
+          </div>
+        </div>
+
+        <div class="relative group overflow-hidden rounded-xl aspect-square scroll-reveal">
+          <img src="https://images.unsplash.com/photo-1645331465778-eb409d112198?q=80&w=1287&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Harvest" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" loading="lazy" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+            <span class="text-white text-sm font-medium">🌾 ফসল কাটা</span>
+          </div>
+        </div>
+
+        <div class="relative group overflow-hidden rounded-xl aspect-square scroll-reveal">
+          <img src="https://images.unsplash.com/photo-1675501344642-92d35d90fe51?q=80&w=2574&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Potato farming" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" loading="lazy" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+            <span class="text-white text-sm font-medium">🥔 আলু চাষ</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- SECTION 5: FARMING TIPS -->
+  <!-- ============================================ -->
+  <section id="tips" class="py-16 md:py-24 relative" style="background-image: url('https://images.unsplash.com/photo-1574943320219-553eb213f72d?w=1920&q=80'); background-size: cover; background-attachment: fixed; background-position: center;">
+    <div class="absolute inset-0 bg-white/92"></div>
+    <div class="relative z-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-12 md:mb-16 scroll-reveal">
+        <span class="inline-block bg-primary-light text-primary-dark text-sm font-semibold px-4 py-1.5 rounded-full mb-4">💡 পরামর্শ</span>
+        <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4" data-i18n="tipsTitle">কৃষি পরামর্শ</h2>
+        <p class="text-gray-600 text-lg" data-i18n="tipsSubtitle">উন্নত চাষের জন্য বিশেষজ্ঞ নির্দেশনা</p>
+      </div>
+
+      <!-- Tips Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
+        <!-- Tip 1: Rice -->
+        <div class="bg-gradient-to-br from-green-50 to-white rounded-2xl p-6 border border-green-100 hover:shadow-lg hover:shadow-primary/10 transition-all duration-300 scroll-reveal">
+          <div class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center mb-4 text-3xl">🌾</div>
+          <h3 class="text-lg font-bold text-gray-900 mb-3" data-i18n="tip1Title">ধান চাষ</h3>
+          <p class="text-gray-600 text-sm leading-relaxed" data-i18n="tip1Desc">আপনার এলাকার জন্য সঠিক জাত বেছে নিন। জমি ভালোভাবে প্রস্তুত করুন, পানির সঠিক মাত্রা বজায় রাখুন, এবং সময়মতো সার প্রয়োগ করুন।</p>
+        </div>
+
+        <!-- Tip 2: Vegetables -->
+        <div class="bg-gradient-to-br from-amber-50 to-white rounded-2xl p-6 border border-amber-100 hover:shadow-lg hover:shadow-amber/10 transition-all duration-300 scroll-reveal">
+          <div class="w-14 h-14 bg-amber-500/10 rounded-xl flex items-center justify-center mb-4 text-3xl">🥬</div>
+          <h3 class="text-lg font-bold text-gray-900 mb-3" data-i18n="tip2Title">শাকসবজি চাষ</h3>
+          <p class="text-gray-600 text-sm leading-relaxed" data-i18n="tip2Desc">সর্বোচ্চ লাভের জন্য মৌসুমী শাকসবজি চাষ করুন। জৈব সার ব্যবহার করুন, সেচের ব্যবস্থা নিশ্চিত করুন, এবং ফসল পরিবর্তন করুন।</p>
+        </div>
+
+        <!-- Tip 3: Pest Control -->
+        <div class="bg-gradient-to-br from-red-50 to-white rounded-2xl p-6 border border-red-100 hover:shadow-lg hover:shadow-red/10 transition-all duration-300 scroll-reveal">
+          <div class="w-14 h-14 bg-red-500/10 rounded-xl flex items-center justify-center mb-4 text-3xl">🐛</div>
+          <h3 class="text-lg font-bold text-gray-900 mb-3" data-i18n="tip3Title">কীট নিয়ন্ত্রণ</h3>
+          <p class="text-gray-600 text-sm leading-relaxed" data-i18n="tip3Desc">কীটপতঙ্গ দ্রুত শনাক্ত করুন। সমন্বিত কীট ব্যবস্থাপনা (IPM) কৌশল ব্যবহার করুন। সঠিক মাত্রায় কীটনাশক প্রয়োগ করুন।</p>
+        </div>
+
+        <!-- Tip 4: Seasonal -->
+        <div class="bg-gradient-to-br from-blue-50 to-white rounded-2xl p-6 border border-blue-100 hover:shadow-lg hover:shadow-blue/10 transition-all duration-300 scroll-reveal">
+          <div class="w-14 h-14 bg-blue-500/10 rounded-xl flex items-center justify-center mb-4 text-3xl">📅</div>
+          <h3 class="text-lg font-bold text-gray-900 mb-3" data-i18n="tip4Title">মৌসুমী নির্দেশিকা</h3>
+          <p class="text-gray-600 text-sm leading-relaxed" data-i18n="tip4Desc">মৌসুম অনুযায়ী ফসল পরিকল্পনা করুন। রবি ও খরিফ মৌসুমের চাহিদা ভিন্ন। কৃষি ক্যালেন্ডার অনুসরণ করুন।</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- SECTION 6: ABOUT -->
+  <!-- ============================================ -->
+  <section id="about" class="py-16 md:py-24 bg-gradient-to-b from-primary-light/30 to-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+        <!-- Left: Image -->
+        <div class="relative scroll-reveal">
+          <div class="rounded-2xl overflow-hidden shadow-2xl shadow-primary/20">
+            <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800&q=80" 
+                 alt="Bangladeshi farmer" 
+                 class="w-full h-64 sm:h-80 lg:h-[450px] object-cover"
+                 loading="lazy" />
+          </div>
+          <!-- Floating card -->
+          <div class="absolute -bottom-6 -right-3 sm:right-6 bg-white rounded-xl shadow-xl p-4 border border-primary/10">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white text-2xl font-bold">দ</div>
+              <div>
+                <p class="font-bold text-gray-900">MD দুলু তরফদার</p>
+                <p class="text-sm text-primary font-medium" data-i18n="aboutOwner">মালিক</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Content -->
+        <div class="scroll-reveal">
+          <span class="inline-block bg-primary-light text-primary-dark text-sm font-semibold px-4 py-1.5 rounded-full mb-4">🏪 আমাদের সম্পর্কে</span>
+          <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-6" data-i18n="aboutTitle">আমাদের সম্পর্কে</h2>
+          
+          <p class="text-gray-600 leading-relaxed mb-4" data-i18n="aboutP1">তরফদার ট্রেডার্স (দুলু ভাই) একটি বিশ্বস্ত কৃষি সরবরাহ দোকান যা বাংলাদেশী কৃষকদের মানসম্পন্ন পণ্য এবং বিশেষজ্ঞ পরামর্শ দিয়ে সহায়তা করতে নিবেদিত।</p>
+          
+          <p class="text-gray-600 leading-relaxed mb-6" data-i18n="aboutP2">আমরা সাশ্রয়ী মূল্যে প্রিমিয়াম সার, কীটনাশক, বীজ এবং কৃষি সরঞ্জাম সরবরাহ করি। আমাদের লক্ষ্য হলো প্রতিটি কৃষকের উন্নত ফসল ফলন এবং জীবিকা উন্নয়নে সহায়তা করা।</p>
+
+          <!-- Info Cards -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+            <div class="bg-white rounded-xl p-4 border border-gray-100 shadow-sm">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-primary/10 rounded-lg flex items-center justify-center text-xl">👤</div>
+                <div>
+                  <p class="text-xs text-gray-500 font-medium" data-i18n="aboutOwner">মালিক</p>
+                  <p class="font-semibold text-gray-900">MD দুলু তরফদার</p>
+                </div>
+              </div>
+            </div>
+            <div class="bg-white rounded-xl p-4 border border-gray-100 shadow-sm">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-primary/10 rounded-lg flex items-center justify-center text-xl">📍</div>
+                <div>
+                  <p class="text-xs text-gray-500 font-medium" data-i18n="aboutAddress">ঠিকানা</p>
+                  <p class="font-semibold text-gray-900">প্রধান সড়ক, বেগারিতলা বাজার</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mission -->
+          <div class="bg-primary/5 rounded-xl p-5 border-l-4 border-primary">
+            <h4 class="font-bold text-gray-900 mb-2 flex items-center gap-2">
+              <span>🎯</span>
+              <span data-i18n="aboutMission">আমাদের লক্ষ্য</span>
+            </h4>
+            <p class="text-gray-600 text-sm leading-relaxed" data-i18n="aboutMissionText">বাংলাদেশী কৃষকদের মানসম্পন্ন কৃষি পণ্য, বিশেষজ্ঞ নির্দেশনা এবং সাশ্রয়ী সমাধান দিয়ে একটি সমৃদ্ধ কৃষি ভবিষ্যত গড়ে তোলা।</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- SECTION 7: CONTACT -->
+  <!-- ============================================ -->
+  <section id="contact" class="py-16 md:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-12 md:mb-16 scroll-reveal">
+        <span class="inline-block bg-primary-light text-primary-dark text-sm font-semibold px-4 py-1.5 rounded-full mb-4">📞 যোগাযোগ</span>
+        <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4" data-i18n="contactTitle">যোগাযোগ</h2>
+        <p class="text-gray-600 text-lg" data-i18n="contactSubtitle">অর্ডার ও জিজ্ঞাসার জন্য যোগাযোগ করুন</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <!-- Left: Contact Info -->
+        <div class="scroll-reveal">
+          <!-- Contact Cards -->
+          <div class="space-y-4 mb-8">
+            <!-- Phone -->
+            <a href="tel:+8801724707781" class="flex items-center gap-4 bg-primary-light/50 rounded-xl p-4 hover:bg-primary-light transition-colors group">
+              <div class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center text-white text-xl shrink-0 group-hover:scale-110 transition-transform">📱</div>
+              <div>
+                <p class="text-sm text-gray-500 font-medium" data-i18n="contactPhone">কল করুন</p>
+                <p class="text-lg font-bold text-gray-900">01724707781</p>
+              </div>
+            </a>
+
+            <!-- WhatsApp -->
+            <a href="https://wa.me/8801724707781" target="_blank" rel="noopener" class="flex items-center gap-4 bg-green-50 rounded-xl p-4 hover:bg-green-100 transition-colors group">
+              <div class="w-12 h-12 bg-green-500 rounded-xl flex items-center justify-center text-white text-xl shrink-0 group-hover:scale-110 transition-transform">💬</div>
+              <div>
+                <p class="text-sm text-gray-500 font-medium" data-i18n="contactWhatsApp">হোয়াটসঅ্যাপ</p>
+                <p class="text-lg font-bold text-gray-900">01724707781</p>
+              </div>
+            </a>
+
+            <!-- Address -->
+            <a href="https://maps.app.goo.gl/rBFpTcpx5ttwz4hRA" target="_blank" rel="noopener" class="flex items-center gap-4 bg-amber-50 rounded-xl p-4 hover:bg-amber-100 transition-colors group">
+              <div class="w-12 h-12 bg-amber-500 rounded-xl flex items-center justify-center text-white text-xl shrink-0 group-hover:scale-110 transition-transform">📍</div>
+              <div>
+                <p class="text-sm text-gray-500 font-medium" data-i18n="contactAddress">আমাদের ঠিকানা</p>
+                <p class="text-lg font-bold text-gray-900">প্রধান সড়ক, বেগারিতলা বাজার</p>
+              </div>
+            </a>
+          </div>
+
+          <!-- Google Maps Embed -->
+          <div class="rounded-xl overflow-hidden border border-gray-200 shadow-sm">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3654.5!2d89.5!3d23.5!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjPCsDMwJzAuMCJOIDg5wrAzMCcwLjAiRQ!5e0!3m2!1sen!2sbd!4v1" 
+                    width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade" class="w-full"></iframe>
+            <div class="bg-gray-50 p-3 text-center">
+              <a href="https://maps.app.goo.gl/rBFpTcpx5ttwz4hRA" target="_blank" rel="noopener" 
+                 class="text-primary text-sm font-semibold hover:underline inline-flex items-center gap-1">
+                <span>🗺️</span> Google Maps এ দেখুন →
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Contact Form -->
+        <div class="scroll-reveal">
+          <div class="bg-gray-50 rounded-2xl p-6 md:p-8 border border-gray-100">
+            <h3 class="text-xl font-bold text-gray-900 mb-6">📩 আমাদের মেসেজ করুন</h3>
+            
+            <form id="contact-form" class="space-y-4">
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1.5" data-i18n="contactFormName">আপনার নাম</label>
+                <input type="text" name="name" required
+                       data-i18n-placeholder="contactFormName"
+                       class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all bg-white text-gray-900" />
+              </div>
+              
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1.5" data-i18n="contactFormPhone">ফোন নম্বর</label>
+                <input type="tel" name="phone" required
+                       data-i18n-placeholder="contactFormPhone"
+                       class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all bg-white text-gray-900" />
+              </div>
+              
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1.5" data-i18n="contactFormMessage">আপনার বার্তা</label>
+                <textarea name="message" rows="4" required
+                          data-i18n-placeholder="contactFormMessage"
+                          class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all bg-white text-gray-900 resize-none"></textarea>
+              </div>
+              
+              <button type="submit" 
+                      class="w-full bg-primary hover:bg-primary-dark text-white font-semibold py-3.5 rounded-xl transition-colors shadow-lg shadow-primary/30 flex items-center justify-center gap-2">
+                <span data-i18n="contactFormBtn">বার্তা পাঠান</span>
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
+              </button>
+            </form>
+
+            <!-- Success Message -->
+            <div id="form-success" class="hidden mt-4 bg-green-50 border border-green-200 rounded-xl p-4 text-green-700 text-sm font-medium text-center">
+              <span data-i18n="contactFormSuccess">ধন্যবাদ! আমরা শীঘ্রই যোগাযোগ করব।</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- SECTION 8: FOOTER -->
+  <!-- ============================================ -->
+  <footer class="bg-gray-900 text-gray-300">
+    <!-- Main Footer -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
+        <!-- Brand -->
+        <div class="sm:col-span-2 lg:col-span-1">
+          <div class="flex items-center gap-2 mb-4">
+            <span class="text-3xl">🌿</span>
+            <div>
+              <h3 class="text-lg font-bold text-white">তরফদার ট্রেডার্স</h3>
+              <p class="text-sm text-gray-400">(দুলু ভাই)</p>
+            </div>
+          </div>
+          <p class="text-gray-400 text-sm leading-relaxed mb-4">বাংলাদেশী কৃষকদের জন্য বিশ্বস্ত কৃষি পণ্যের দোকান। মানসম্পন্ন সার, বীজ, কীটনাশক ও কৃষি সরঞ্জাম।</p>
+          
+          <!-- WhatsApp Button -->
+          <a href="https://wa.me/8801724707781" target="_blank" rel="noopener"
+             class="inline-flex items-center gap-2 bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            WhatsApp
+          </a>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="text-white font-semibold mb-4" data-i18n="footerQuickLinks">দ্রুত লিংক</h4>
+          <ul class="space-y-2">
+            <li><a href="#home" class="text-gray-400 hover:text-primary transition-colors text-sm" data-i18n="navHome">হোম</a></li>
+            <li><a href="#products" class="text-gray-400 hover:text-primary transition-colors text-sm" data-i18n="navProducts">পণ্যসমূহ</a></li>
+            <li><a href="#tips" class="text-gray-400 hover:text-primary transition-colors text-sm" data-i18n="navTips">কৃষি পরামর্শ</a></li>
+            <li><a href="#about" class="text-gray-400 hover:text-primary transition-colors text-sm" data-i18n="navAbout">আমাদের সম্পর্কে</a></li>
+            <li><a href="#contact" class="text-gray-400 hover:text-primary transition-colors text-sm" data-i18n="navContact">যোগাযোগ</a></li>
+          </ul>
+        </div>
+
+        <!-- Products -->
+        <div>
+          <h4 class="text-white font-semibold mb-4" data-i18n="footerProducts">পণ্যসমূহ</h4>
+          <ul class="space-y-2">
+            <li><a href="#products" class="text-gray-400 hover:text-primary transition-colors text-sm" data-i18n="catFertilizers">সার</a></li>
+            <li><a href="#products" class="text-gray-400 hover:text-primary transition-colors text-sm" data-i18n="catPesticides">কীটনাশক</a></li>
+            <li><a href="#products" class="text-gray-400 hover:text-primary transition-colors text-sm" data-i18n="catSeeds">বীজ</a></li>
+            <li><a href="#products" class="text-gray-400 hover:text-primary transition-colors text-sm" data-i18n="catTools">কৃষি সরঞ্জাম</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div>
+          <h4 class="text-white font-semibold mb-4" data-i18n="footerContact">যোগাযোগ তথ্য</h4>
+          <ul class="space-y-3">
+            <li class="flex items-center gap-2 text-sm">
+              <span>📱</span>
+              <a href="tel:+8801724707781" class="text-gray-400 hover:text-primary transition-colors">01724707781</a>
+            </li>
+            <li class="flex items-start gap-2 text-sm">
+              <span>📍</span>
+              <a href="https://maps.app.goo.gl/rBFpTcpx5ttwz4hRA" target="_blank" rel="noopener" class="text-gray-400 hover:text-primary transition-colors">প্রধান সড়ক, বেগারিতলা বাজার</a>
+            </li>
+            <li class="flex items-center gap-2 text-sm">
+              <span>⏰</span>
+              <span class="text-gray-400">সকাল ৮:০০ - রাত ৯:০০</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="border-t border-gray-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+          <p class="text-gray-500 text-sm text-center sm:text-left">
+            © 2024 তরফদার ট্রেডার্স। <span data-i18n="footerRights">সর্বস্বত্ব সংরক্ষিত</span>।
+          </p>
+          <p class="text-gray-500 text-sm" data-i18n="footerPowered">তরফদার ট্রেডার্স কর্তৃক পরিচালিত</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/8801724707781" target="_blank" rel="noopener"
+     class="fixed bottom-6 right-6 z-50 w-14 h-14 bg-green-500 hover:bg-green-600 text-white rounded-full shadow-lg shadow-green-500/30 flex items-center justify-center transition-colors hover:scale-110 active:scale-95"
+     aria-label="WhatsApp">
+    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- Back to Top -->
+  <button onclick="window.scrollTo({top:0,behavior:'smooth'})" 
+          class="fixed bottom-6 left-6 z-50 w-12 h-12 bg-primary/80 hover:bg-primary text-white rounded-full shadow-lg flex items-center justify-center transition-all hover:scale-110 active:scale-95 opacity-0 pointer-events-none"
+          id="back-to-top"
+          aria-label="Back to top">
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"/></svg>
+  </button>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
